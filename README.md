@@ -2,7 +2,7 @@
 
 KeySlicer is free to download and use on macOS. It turns existing screen recordings into screenshots, finds distinct screens automatically, and stitches scrolling footage into long screenshots. Refine the selection on a timeline, then save the screenshots, copy them to the clipboard, or paste them into Figma.
 
-**[Download for free](https://github.com/andreyaxelrod/KeySlicer/releases/latest)** · macOS 15 or later · [Version 1.0.53](https://github.com/andreyaxelrod/KeySlicer/releases/tag/v1.0.53)
+**[Download for free](https://github.com/andreyaxelrod/KeySlicer/releases/latest)** · macOS 15 or later · [Version 1.0.54](https://github.com/andreyaxelrod/KeySlicer/releases/tag/v1.0.54)
 
 ## Extract screenshots from a screen recording and paste them into Figma
 
@@ -15,7 +15,7 @@ For example, turn an MP4 or MOV recording of a product walkthrough into a set of
 ## What you can do
 
 - Open or drop one or several videos and automatically capture distinct screens. Adjust scan settings or add and remove keyframes on the timeline.
-- Keep recent videos in a sidebar, resume the last opened video, and reuse locally cached analysis. The sidebar opens immediately without animation when you open a video or a batch. Analysis continues when you switch videos. Stop a video's analysis from its ellipsis menu and keep the screenshots collected so far.
+- Keep recent videos in a sidebar, resume the last opened video, and reuse locally cached analysis. Both sidebars remember whether you left them open or hidden when opening videos or batches. Sidebar transitions have no opening animation. Analysis continues when you switch videos. Stop a video's analysis from its ellipsis menu and keep the screenshots collected so far.
 - Expand the timeline with **⌘T** to work with long recordings. Select multiple screenshots, scrub freely without changing your selection, delete them together, and undo up to 30 deletion actions.
 - Stitch scrolling footage into a long screenshot. Overlapping scroll segments can be joined into one screenshot. The gallery shows the start and end times of each stitch.
 - Select a range with Shift-click or individual screenshots with Command-click. In multiselect mode, click additional cards to add them without clearing earlier selections. Start a selection rectangle in a gallery gap or blank space, including below a short gallery or on the timeline timecode ruler. Hold Command or Shift to add to the selection. Click empty space in the gallery or below the video to clear the selection. Click empty space again to exit multiselect. Drag near a gallery or expanded timeline edge to scroll to additional frames. Export only the checked cards to ZIP, clipboard, Figma or AirDrop.
