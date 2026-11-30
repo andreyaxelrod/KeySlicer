@@ -1,14 +1,14 @@
-# KeySlicer
+# QuickSlicer
 
-KeySlicer is free to download and use on macOS. It turns existing screen recordings into screenshots, finds distinct screens automatically, and stitches scrolling footage into long screenshots. Refine the selection on a timeline, then save the screenshots, copy them to the clipboard, or paste them into Figma.
+QuickSlicer is free to download and use on macOS. It turns existing screen recordings into screenshots, finds distinct screens automatically, and stitches scrolling footage into long screenshots. Refine the selection on a timeline, then save the screenshots, copy them to the clipboard, or paste them into Figma.
 
-**[Download for free](https://github.com/andreyaxelrod/KeySlicer/releases/latest)** · macOS 15 or later · [Version 1.0.54](https://github.com/andreyaxelrod/KeySlicer/releases/tag/v1.0.54)
+**[Download for free](https://github.com/andreyaxelrod/QuickSlicer/releases/latest)** · macOS 15 or later · [Version 1.0.56](https://github.com/andreyaxelrod/QuickSlicer/releases/tag/v1.0.56)
 
 ## Extract screenshots from a screen recording and paste them into Figma
 
 For example, turn an MP4 or MOV recording of a product walkthrough into a set of screens for a design review.
 
-1. Open the recording in KeySlicer. It detects distinct screens and places them on the timeline.
+1. Open the recording in QuickSlicer. It detects distinct screens and places them on the timeline.
 2. Review the results and check the screenshots you want to export.
 3. Choose **Export → Copy to Figma**, then paste into your Figma file. The screenshots appear together in an Auto Layout frame.
 
@@ -26,7 +26,8 @@ For example, turn an MP4 or MOV recording of a product walkthrough into a set of
 - Right-click a screenshot to save that card or copy it to Figma. With multiple cards checked, the menu acts on the checked group.
 - Copy screenshots into Figma as an Auto Layout frame, copy images to the clipboard, or export a ZIP. Command-C copies images by default; choose another clipboard export in General settings. Preparation and completion appear in a status bubble below Export; Figma copying includes a Command-V paste reminder. The Export button keeps its normal appearance.
 - Use Command-A to select all screenshots, Command-Shift-A to clear the selection, Escape to leave multiselect, and Command-Z to undo deletion. Playback stays available during selection; shortcuts work across keyboard layouts.
-- Adjust volume from a compact vertical control. Playback starts muted. Sidebars collapse as the window narrows.
+- Cycle playback speed through 0.5×, 1×, 1.5×, 2×, 4× and 8×; your selection is remembered. Adjust sound below the video. Scrubbing over the scene and timeline uses the same direction and speed.
+- Switch the screenshot panel between hidden, two-column and maximum-width modes. Panels adapt to keep enough space for the video scene.
 - Automate imports and exports with watched folders. Optional deletion of app-owned working copies is available when both input and output are configured; originals are preserved.
 - Choose Dark, Light, or System default appearance. Dark is the default.
 - Choose from 33 interface languages with right-to-left (RTL) support.
@@ -47,9 +48,11 @@ For formats handled by macOS, compatibility also depends on the codec inside the
 
 ## Install and update
 
-Open the downloaded DMG, drag KeySlicer into Applications, then open it from Applications. KeySlicer is Developer ID signed and notarized by Apple. On first launch, macOS may ask you to confirm that you want to open an app downloaded from the internet.
+Open the downloaded DMG, drag QuickSlicer into Applications, then open it from Applications. QuickSlicer is Developer ID signed and notarized by Apple. On first launch, macOS may ask you to confirm that you want to open an app downloaded from the internet.
 
-To update an installed copy, choose **KeySlicer → Check for Updates…**.
+The application is named **QuickSlicer.app**. Updating an existing installation migrates the application name while retaining settings and recent videos.
+
+To update an installed copy, choose **QuickSlicer → Check for Updates…**.
 
 By Andrey Axelrod  
 Kudos to Aleksei Bogomolov

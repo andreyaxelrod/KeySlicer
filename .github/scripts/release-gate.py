@@ -2,7 +2,7 @@
 """Public-only release controller. Contains no private source or signing secrets."""
 import base64, datetime, hashlib, json, os, pathlib, re, subprocess, tempfile
 PUBLIC_KEY = 'a41L8rrGO5Dk88dazbS5T9TQpu9KrgkLMJU0xdc1nh8='
-REPO = 'andreyaxelrod/KeySlicer'
+REPO = 'andreyaxelrod/QuickSlicer'
 REQUIRED = {'inputs', 'native', 'preflight', 'signing', 'final_launch', 'update_install', 'artifact_verification'}
 
 def run(*args):
