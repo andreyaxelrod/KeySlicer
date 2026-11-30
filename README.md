@@ -2,7 +2,7 @@
 
 QuickSlicer is free to download and use on macOS. It turns existing screen recordings into screenshots, finds distinct screens automatically, and stitches scrolling footage into long screenshots. Refine the selection on a timeline, then save the screenshots, copy them to the clipboard, or paste them into Figma.
 
-**[Download for free](https://github.com/andreyaxelrod/QuickSlicer/releases/latest)** · macOS 15 or later · [Version 1.0.58](https://github.com/andreyaxelrod/QuickSlicer/releases/tag/v1.0.58)
+**[Download for free](https://github.com/andreyaxelrod/QuickSlicer/releases/latest)** · macOS 15 or later · [Version 1.0.59](https://github.com/andreyaxelrod/QuickSlicer/releases/tag/v1.0.59)
 
 ## Extract screenshots from a screen recording and paste them into Figma
 
@@ -27,7 +27,7 @@ For example, turn an MP4 or MOV recording of a product walkthrough into a set of
 - Copy screenshots into Figma as an Auto Layout frame, copy images to the clipboard, or export a ZIP. Command-C copies images by default; choose another clipboard export in General settings. Preparation and completion appear in a status bubble below Export; Figma copying includes a Command-V paste reminder. The Export button keeps its normal appearance.
 - Use Command-A to select all screenshots, Command-Shift-A to clear the selection, Escape to leave multiselect, and Command-Z to undo deletion. Playback stays available during selection; shortcuts work across keyboard layouts.
 - Cycle playback speed through 0.5×, 1×, 1.5×, 2×, 4× and 8×; your selection is remembered. Adjust sound below the video. Scrubbing over the scene and timeline uses the same direction and speed.
-- Select maximum-width, two-column or hidden screenshot-panel modes with a three-segment control that shows the active layout. Multiselect is a separate button; Export stays at the left edge of the open panel, with deletion and selection controls to its right. Panels adapt to keep enough space for the video scene. Sidebar dividers stay aligned across the header and content in native macOS full-screen mode.
+- Select maximum-width, two-column or hidden screenshot-panel modes with a three-segment control that shows the active layout. Multiselect is a separate button; Export stays at the left edge of the open panel, with deletion and selection controls to its right. Panels adapt to keep enough space for the video scene. Sidebar dividers stay aligned across the header and content in native macOS full-screen mode, and the toolbar background stays uniform when switching panels.
 - Automate imports and exports with watched folders. Optional deletion of app-owned working copies is available when both input and output are configured; originals are preserved.
 - Choose Dark, Light, or System default appearance. Dark is the default.
 - Choose from 33 interface languages with right-to-left (RTL) support.
