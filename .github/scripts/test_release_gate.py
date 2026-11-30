@@ -14,7 +14,7 @@ class ReleaseGateTests(unittest.TestCase):
         self.key=Ed25519PrivateKey.generate()
         public=self.key.public_key().public_bytes_raw()
         self.patch=patch.object(gate,'PUBLIC_KEY',base64.b64encode(public).decode());self.patch.start();self.addCleanup(self.patch.stop)
-        self.good={'schema':1,'repository':'andreyaxelrod/KeySlicer','version':'1.0.99','build':'100','draft_id':123,
+        self.good={'schema':1,'repository':'andreyaxelrod/QuickSlicer','version':'1.0.99','build':'100','draft_id':123,
                    'created_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),
                    'checks':{k:True for k in gate.REQUIRED},
                    'assets':{n:{'size':10,'sha256':'a'*64} for n in ['KeySlicer-1.0.99.dmg','appcast.xml','FFmpeg-source.zip']}}
@@ -29,7 +29,7 @@ class ReleaseGateTests(unittest.TestCase):
             with self.assertRaises((ValueError,AssertionError,InvalidSignature)):gate.validate(p,s)
     def test_rejects_missing_failed_expired_wrong_repository_and_extra_assets(self):
         mutations=[{'checks':{}},{'checks':dict(self.good['checks'],native=False)},
-                   {'created_utc':'2000-01-01T00:00:00+00:00'},{'repository':'attacker/repo'},
+                   {'created_utc':'2000-01-01T00:00:00+00:00'},{'repository':'attacker/repo'},{'repository':'andreyaxelrod/KeySlicer'},
                    {'assets':dict(self.good['assets'],**{'source.zip':{'size':10,'sha256':'a'*64}})}]
         for change in mutations:
             with self.subTest(change=change),self.assertRaises((AssertionError,ValueError)):

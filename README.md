@@ -2,7 +2,7 @@
 
 QuickSlicer is free to download and use on macOS. It turns existing screen recordings into screenshots, finds distinct screens automatically, and stitches scrolling footage into long screenshots. Refine the selection on a timeline, then save the screenshots, copy them to the clipboard, or paste them into Figma.
 
-**[Download for free](https://github.com/andreyaxelrod/KeySlicer/releases/latest)** · macOS 15 or later · [Version 1.0.56](https://github.com/andreyaxelrod/KeySlicer/releases/tag/v1.0.56)
+**[Download for free](https://github.com/andreyaxelrod/QuickSlicer/releases/latest)** · macOS 15 or later · [Version 1.0.56](https://github.com/andreyaxelrod/QuickSlicer/releases/tag/v1.0.56)
 
 ## Extract screenshots from a screen recording and paste them into Figma
 
@@ -50,7 +50,7 @@ For formats handled by macOS, compatibility also depends on the codec inside the
 
 Open the downloaded DMG, drag QuickSlicer into Applications, then open it from Applications. QuickSlicer is Developer ID signed and notarized by Apple. On first launch, macOS may ask you to confirm that you want to open an app downloaded from the internet.
 
-The application is named **QuickSlicer.app**. Updating from the former KeySlicer.app name migrates the application name while retaining settings and recent videos.
+The application is named **QuickSlicer.app**. Updating an existing installation migrates the application name while retaining settings and recent videos.
 
 To update an installed copy, choose **QuickSlicer → Check for Updates…**.
 
